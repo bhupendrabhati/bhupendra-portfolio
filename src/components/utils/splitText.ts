@@ -29,12 +29,12 @@ export default function setSplitText() {
       para.split?.revert();
     }
 
-    para.split = new SplitText(para, {
+    const split = new SplitText(para, {
       type: "lines,words",
       linesClass: "split-line",
     });
 
-    const split = para.split!;
+    para.split = split;
 
     para.anim = gsap.fromTo(
       split.words,
@@ -60,12 +60,12 @@ export default function setSplitText() {
       title.split?.revert();
     }
 
-    title.split = new SplitText(title, {
+    const split = new SplitText(title, {
       type: "chars,lines",
       linesClass: "split-line",
     });
 
-    const split = title.split!;
+    title.split = split;
 
     title.anim = gsap.fromTo(
       split.chars,
